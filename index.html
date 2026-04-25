@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquilix ($AQLX) - Eagles Don't Walk</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0a0a0a, #1a1a1a);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+      background: url('images/aquilix1.jpeg') no-repeat center;
+      background-size: cover;
+    }
+    header img.logo {
+      width: 200px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    button {
+      background: gold;
+      border: none;
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    .counters div {
+      display: inline-block;
+      margin: 20px;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .tokenomics ul, .roadmap ol {
+      list-style: none;
+      padding: 0;
+    }
+    .tokenomics li, .roadmap li {
+      margin: 10px 0;
+      background: #333;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    footer {
+      background: #111;
+      padding: 20px;
+    }
+    footer button {
+      background: #444;
+      color: #fff;
+    }
+    .mascot {
+      width: 150px;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <img src="images/aquilix2.jpeg" alt="Aquilix Logo" class="logo">
+    <h1>Aquilix ($AQLX)</h1>
+    <p>Kartallar Yürümez. Gökyüzüne Uç!</p>
+    <button onclick="window.open('https://pancakeswap.finance', '_blank')">🚀 UÇMAYA BAŞLA</button>
+  </header>
+
+  <!-- Sayaçlar -->
+  <section class="counters">
+    <div>
+      <h2>Holder Sayısı</h2>
+      <p id="holderCount">1000</p>
+    </div>
+    <div>
+      <h2>Staking Ödülleri</h2>
+      <p id="stakingRewards">5,000,000,000</p>
+    </div>
+    <img src="images/aquilix3.jpeg" alt="Küçük Kartal" class="mascot">
+  </section>
+
+  <!-- Tokenomics -->
+  <section class="tokenomics">
+    <h2>Tokenomics</h2>
+    <ul>
+      <li>%30 Developer (kilitli)</li>
+      <li>%20 Marketing</li>
+      <li>%20 Liquidity (kilitli)</li>
+      <li>%20 Airdrop & Rewards</li>
+      <li>%10 Pre-sale</li>
+    </ul>
+    <img src="images/aquilix4.png" alt="Tokenomics Kartalı" class="mascot">
+  </section>
+
+  <!-- Roadmap -->
+  <section class="roadmap">
+    <h2>Roadmap</h2>
+    <ol>
+      <li>Yumurta (Lansman)</li>
+      <li>Yavru Kartal (Büyüme)</li>
+      <li>Kartal (Uçuş)</li>
+      <li>Ana Kartal (Zirve)</li>
+    </ol>
+    <img src="images/aquilix5.png" alt="Roadmap Kartalı" class="mascot">
+  </section>
+
+  <!-- Airdrop -->
+  <section class="airdrop">
+    <h2>Airdrop Kayıt Formu</h2>
+    <p>İlk 10.000 kişiye 1.000 $AQLX ödül!</p>
+    <a href="https://forms.gle/airdropform" target="_blank">
+      <button>Formu Doldur ve Ödülünü Al</button>
+    </a>
+    <img src="images/aquilix6.jpeg" alt="Airdrop Kartalı" class="mascot">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <button onclick="window.open('https://x.com/AquilixCoin','_blank')">X'i Takip Et</button>
+    <button onclick="window.open('https://t.me/AQLXCoinchat','_blank')">Telegrama Katıl</button>
+    <button onclick="window.open('https://bscscan.com/address/0x562F23a589773e14bA9D538E43e92EA9d6C271f4','_blank')">BSCScan</button>
+    <p>© 2026 Aquilix ($AQLX)</p>
+  </footer>
+
+  <script>
+    // Holder sayacı simülasyonu
+    let holderCount = 1000;
+    function increaseHolder() {
+      if(holderCount < 50000){
+        holderCount += 10;
+        document.getElementById("holderCount").innerText = holderCount;
+      }
+    }
+    setInterval(increaseHolder, 5000);
+
+    // Staking ödülleri azalması
+    let stakingRewards = 5000000000;
+    function decreaseRewards() {
+      if(stakingRewards > 0){
+        stakingRewards -= 100000;
+        document.getElementById("stakingRewards").innerText = stakingRewards.toLocaleString();
+      }
+    }
+    setInterval(decreaseRewards, 10000);
+  </script>
+</body>
+</html>
